@@ -6,4 +6,4 @@ This is a **portfolio / demonstration project** only.
 - The code here is a **generic, simplified version** using example config and placeholder data. It is not copied from any proprietary codebase.
 - No real credentials, internal hostnames, or company-specific identifiers are included.
 
-Use at your own discretion.
+
